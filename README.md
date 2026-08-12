@@ -1,7 +1,7 @@
 # awesome-entity-resolution
 
 aka record linkage, entity matching
-
+- [DeepMatcher](https://github.com/anhaidgroup/deepmatcher)
 - DeepER
 - AutoER [paper](https://arxiv.org/pdf/1908.06049v1.pdf)
 - ZeroER [paper](https://arxiv.org/pdf/1908.06049.pdf)
