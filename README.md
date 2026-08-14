@@ -27,6 +27,8 @@ aka record linkage, entity matching
 
 - https://github.com/madmatcher/matchflow
 - https://github.com/OlivierBinette/er-evaluation
+- https://github.com/cleanzr/exchanger
+- https://github.com/kosukeimai/fastLink
 
 ## Blocking
 - https://github.com/anhaidgroup/delex
