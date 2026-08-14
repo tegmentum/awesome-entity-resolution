@@ -13,7 +13,9 @@ aka record linkage, entity matching
 - Dedoop
 - Nadeef
 - [Magellan](https://sites.google.com/site/anhaidgroup/projects/magellan)
-
+- [Python Record Linkage Toolkit](https://github.com/J535D165/recordlinkage)
+- [zingg](https://github.com/zinggAI/zingg)
+  
 ## Commercial
 - [Senzing](https://senzing.com)
 - Tamr
