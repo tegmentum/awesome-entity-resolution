@@ -15,6 +15,23 @@ aka record linkage, entity matching
 - [Magellan](https://sites.google.com/site/anhaidgroup/projects/magellan)
 - [Python Record Linkage Toolkit](https://github.com/J535D165/recordlinkage)
 - [zingg](https://github.com/zinggAI/zingg)
+- https://github.com/anhaidgroup/deepmatcher
+- https://github.com/cleanzr/dblink
+- https://github.com/vaneseltine/nominally
+
+## Parsing
+- https://github.com/vaneseltine/nominally
+- https://github.com/Living-with-machines/DeezyMatch
+- https://github.com/derek73/python-nameparser
+- https://github.com/datamade/probablepeople
+
+- https://github.com/madmatcher/matchflow
+- https://github.com/OlivierBinette/er-evaluation
+
+## Blocking
+- https://github.com/anhaidgroup/delex
+- https://github.com/facebookresearch/StarSpace
+- https://github.com/vintasoftware/entity-embed
   
 ## Commercial
 - [Senzing](https://senzing.com)
@@ -23,6 +40,7 @@ aka record linkage, entity matching
 - IBM InfoSphere
 
 ## OpenSource
+- https://github.com/cleanzr/clevr
 - [dedupeio/dedupe](https://github.com/dedupeio/dedupe)
 - [Record Linkage Toolkit](https://github.com/J535D165/recordlinkage)
 - https://github.com/J535D165/data-matching-software
